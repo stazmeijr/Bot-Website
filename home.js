@@ -1,8 +1,8 @@
 /* ---------- live player demo ---------- */
 const TRACKS = [
-  { title: "Midnight Drive (Official Video)", artist: "Hoshi Ame", dur: 264, hue: 340 },
-  { title: "Paper Lanterns",                  artist: "Yuzu Hana", dur: 221, hue: 200 },
-  { title: "Static Bloom",                    artist: "Nami Rei",  dur: 185, hue: 270 },
+  { title: "Kimcil Kepolen", artist: "NDX AKA", dur: 264, hue: 340 },
+  { title: "Nemen", artist: "NDX AKA", dur: 221, hue: 200 },
+  { title: "Bukan Boyband", artist: "Tipe-X", dur: 185, hue: 270 },
 ];
 const VOLUMES = [100, 50, 0];
 
