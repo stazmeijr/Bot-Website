@@ -1,4 +1,3 @@
-/* [name, description, DJ-only, usage] - shared by the home page and the commands page. */
 const COMMANDS = {
   Music: [
     ["play", "Play a song, link or playlist", false, "/play <song or link>"],
