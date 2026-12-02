@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-title="Commands">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Commands · Muno</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-commands">
+<div class="wrap">
+  <div class="glow" aria-hidden="true"></div>
+
+  <nav>
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V6l11-2v12.2A3 3 0 1 1 18 13V7.6L11 8.9V18a3 3 0 1 1-2-2.8z"/></svg></span>
+      <span class="bot-name">Muno</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="hide-sm">Home</a>
+      <a href="index.html#features" class="hide-sm">Features</a>
+      <a class="btn btn-primary btn-sm invite-link" href="#" target="_blank" rel="noopener">Add to Discord</a>
+    </div>
+  </nav>
+
+  <header class="page-head">
+    <a class="back" href="index.html"><i aria-hidden="true">←</i> Back to home</a>
+    <div class="eyebrow"><span class="dot"></span>Command list</div>
+    <h1>Everything the bot can do.</h1>
+    <p class="lead"><span id="total">54</span> commands in <span id="cat-total">5</span> categories. Tap a command's usage to copy it. <b class="dj-note">DJ</b> marks commands limited to the DJ role when DJ mode is on.</p>
+  </header>
+
+  <div class="toolbar">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <input class="search" id="q" type="search" placeholder="Search commands" aria-label="Search commands">
+  </div>
+
+  <main id="results"></main>
+  <div class="empty" id="empty" hidden>No command matches that search.</div>
+
+  <section class="final">
+    <h2>Ready to try them?</h2>
+    <p>Add the bot, join a voice channel and send <code>/play</code>.</p>
+    <div class="cta">
+      <a class="btn btn-primary invite-link" href="#" target="_blank" rel="noopener">Add to Discord</a>
+      <a class="btn btn-ghost support-link" href="#" target="_blank" rel="noopener">Join support server</a>
+    </div>
+  </section>
+
+  <footer>
+    <div>© <span id="year"></span> <span class="bot-name">Muno</span> · made by Staz</div>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a class="invite-link" href="#" target="_blank" rel="noopener">Invite</a>
+      <a class="support-link" href="#" target="_blank" rel="noopener">Support</a>
+    </div>
+  </footer>
+</div>
+<script src="config.js"></script>
+<script src="commands-data.js"></script>
+<script src="commands.js"></script>
+</body>
+</html>
